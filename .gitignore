@@ -1,0 +1,12 @@
+# Ignore video files and the domains folder
+*.mp4
+domains/
+
+# Ignore the virtual environment (very important!)
+jjk_env/
+
+# Ignore compiled ML models
+*.pkl
+
+# Ignore Python cache
+__pycache__/
