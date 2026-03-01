@@ -5,8 +5,5 @@ domains/
 # Ignore the virtual environment (very important!)
 jjk_env/
 
-# Ignore compiled ML models
-*.pkl
-
 # Ignore Python cache
 __pycache__/
